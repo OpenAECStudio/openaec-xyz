@@ -16,7 +16,7 @@ Een klant kan drie dingen zijn, en het portaal kent ze alle drie:
 - **Koper** van één bouwnummer in een project met meer woningen: ziet alleen zijn eigen woning ("volg je woning").
 - **Opdrachtgever** van een heel project: ziet het project.
 - **Hoofdgebruiker** bij een zakelijke klant: ziet alle projecten van zijn organisatie en nodigt collega's uit. Dit
-  is wat het concept van de Hout Cloud bij Van Dorp Hout al laat zien: de hovenier ziet zijn projecten met tekeningen
+  is wat een eerder concept voor een houthandel al laat zien: de hovenier ziet zijn projecten met tekeningen
   en het 3D-model, en dient er nieuwe in.
 
 ## Wat de klant ziet

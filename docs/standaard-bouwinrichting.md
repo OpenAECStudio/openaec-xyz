@@ -5,7 +5,7 @@ Stand 20 november 2026. Voorstel; de eerste versie van de app staat in openaec-b
 ## Waarom
 
 Een nieuwe ERP-omgeving in de SuperCloud is kaal ERPNext. Onze klanten zitten allemaal in de bouw, maar niets in de
-omgeving weet dat. Gemeten op 19 november op de omgevingen van Van Mierlo, Dorphout en de demo:
+omgeving weet dat. Gemeten op 19 november op twee omgevingen van klanten en de demo:
 
 - **Apps:** ERPNext, Y-Next en de OpenAEC-apps (Beheer, SSO, Storage, werkplek, BIM). CRM, Raven, HRMS, Helpdesk, Wiki,
   Insights en Gameplan staan in het image, maar een beheerder moet ze per stuk zelf toevoegen
@@ -141,10 +141,3 @@ Bij een **bestaande** omgeving blijft het schema zoals het is: een schema wissel
 3. **Raven**: naast de berichten van Y-Next, of in plaats daarvan? Twee chats in één omgeving is verwarrend.
 4. **Modelomgeving**: op staging nu, of pas in prod na de verhuizing?
 5. **Bestaande klanten**: het profiel bij iedereen aanvullen, of alleen bij wie erom vraagt?
-
-## Los hiervan: Van Mierlo
-
-De omgeving van Van Mierlo heeft honderden fouten in het Error Log (19 november) over de doctypes `VM Rubriek` en
-`VM Toegangsrol`. Die zijn als ingebouwd doctype aangemaakt in plaats van als maatwerk; Frappe zoekt daardoor code die
-niet bestaat. Dat is maatwerk in die ene omgeving en geen fout van de standaard. Herstellen vraagt een wijziging in de
-omgeving van de klant, dus pas na akkoord.
